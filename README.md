@@ -38,7 +38,7 @@ A pinout shows where the wires go. The **[Car Electronics & Car Hacking: Diagnos
 
 - [Bosch ECU pinouts](https://github.com/typhoniks/Bosch-ECU-Pinout) (EDC17, EDC7, ME, M)
 - [Siemens ECU pinouts](https://github.com/typhoniks/Siemens-ECU-Pinout) (SID, Simos, MSD/MSV, SIM, EMS, PPD)
-- [Search all 207 ECUs by name or car make: ocsaly.com/ecu-pinouts](https://ocsaly.com/ecu-pinouts/?utm_source=github&utm_medium=readme&utm_campaign=ecu_pinouts&utm_content=delphi_more)
+- [All ECU pinouts in one place: ocsaly.com/ecu-pinouts](https://ocsaly.com/ecu-pinouts/?utm_source=github&utm_medium=readme&utm_campaign=ecu_pinouts&utm_content=delphi_more)
 - [UDS and OBD2 reference](https://github.com/typhoniks/uds-obd2-reference): negative response codes, services, DIDs and PIDs, with a Python decoder
 
 ## Found a mistake or have a pinout to add?
