@@ -30,6 +30,16 @@ Connector pinout diagrams for **23 Delphi engine control units**, free for techn
 
 To read or write an ECU on the bench you only need five of its pins: **+12 V permanent (KL30)**, **+12 V ignition (KL15)**, **ground (KL31)**, and **CAN-High / CAN-Low** (or K-line on older units). Use a current-limited 12 to 13.8 V supply and check every pin with a multimeter before you power up. The full guide is on [Ocsaly](https://ocsaly.com/ecu-pinouts/?utm_source=github&utm_medium=readme&utm_campaign=ecu_pinouts&utm_content=delphi_bench).
 
+## Free tools for the next step
+
+They run in the browser and need no account.
+
+- [OBD2 port tester](https://ocsaly.com/tools/obd2-port-tester/?utm_source=github&utm_medium=readme&utm_campaign=ecu_pinouts&utm_content=delphi_tool_port): the scanner will not connect? Enter what you measure on the port and see what it means
+- [UDS and OBD2 message decoder](https://ocsaly.com/tools/uds-obd2-decoder/?utm_source=github&utm_medium=readme&utm_campaign=ecu_pinouts&utm_content=delphi_tool_uds): paste CAN frames or scan tool output and read every byte, for example why the ECU answered `7F 22 31`
+- [CAN log viewer](https://ocsaly.com/tools/can-log-viewer/?utm_source=github&utm_medium=readme&utm_campaign=ecu_pinouts&utm_content=delphi_tool_log): compare two logs and find the message that changed
+- [Voltage drop calculator](https://ocsaly.com/tools/wire-voltage-drop-calculator/?utm_source=github&utm_medium=readme&utm_campaign=ecu_pinouts&utm_content=delphi_tool_drop): pick the right wire size, or find a bad cable or ground from your readings
+- [CAN bus fault codes](https://github.com/typhoniks/can-bus-fault-codes): what U codes mean and what to test first
+
 ## Learn the skill behind the pinout
 
 A pinout shows where the wires go. The **[Car Electronics & Car Hacking: Diagnose, Fix and Hack](https://ocsaly.com/courses/can-bus-hacking/?utm_source=github&utm_medium=readme&utm_campaign=ecu_pinouts&utm_content=delphi_course)** course teaches what they do: test sensors and wiring, read the car's network and find faults with simple do-it-yourself tools.
